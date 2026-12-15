@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# IDE and OS files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Datasets and experiment outputs
+matlab/data/
+python/drug_discovery/data/*.tar.gz
+python/drug_discovery/data/*.mtx
+python/drug_discovery/data/*.npy
+python/network/dataset/*.parquet
+OUT_*
+*.mat
