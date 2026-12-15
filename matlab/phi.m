@@ -1,4 +1,4 @@
-load('C:\Users\balazs.pejo\Documents\MATLAB\data\netflix\G1\5-5.mat');
+load('data/netflix/G1/5-5.mat');
 alma=cell2mat(group(1,1));
 korte=cell2mat(group(2,1));
 alma=alma(randperm(size(alma,1)),:);

@@ -20,3 +20,4 @@ python/drug_discovery/data/*.npy
 python/network/dataset/*.parquet
 OUT_*
 *.mat
+*.asv
